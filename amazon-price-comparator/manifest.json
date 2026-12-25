@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Price Comparator MVP",
+  "version": "0.3.5",
+  "description": "Compare an Amazon India product with visible search results from Flipkart, Croma and Reliance Digital.",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.amazon.in/*",
+    "https://amazon.in/*",
+    "https://www.flipkart.com/*",
+    "https://www.croma.com/*",
+    "https://www.reliancedigital.in/*",
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "action": {
+    "default_title": "Compare prices",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.in/*",
+        "https://amazon.in/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.flipkart.com/*",
+        "https://flipkart.com/*",
+        "https://www.croma.com/*",
+        "https://www.reliancedigital.in/*"
+      ],
+      "js": [
+        "retailer-content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

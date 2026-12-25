@@ -1,0 +1,52 @@
+:root { color-scheme: light; font-family: Inter, Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; width: 390px; background: #f7f8fa; color: #17202a; }
+.app { padding: 16px; }
+header { display: flex; align-items: center; gap: 11px; margin-bottom: 15px; }
+.brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 11px; background: #17202a; color: white; font-size: 23px; font-weight: 700; }
+h1 { font-size: 17px; margin: 0 0 3px; }
+.subtitle, .hint, footer, .result-note { color: #687482; }
+.subtitle { font-size: 12px; margin: 0; }
+.status { padding: 12px; border-radius: 10px; background: white; color: #536170; font-size: 12px; line-height: 1.5; }
+.product { margin-top: 12px; background: white; border: 1px solid #e7eaee; border-radius: 12px; padding: 14px; }
+.eyebrow { color: #778391; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
+h2 { font-size: 14px; line-height: 1.45; margin: 8px 0 11px; }
+.meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.amazon-price { font-size: 19px; font-weight: 750; color: #147a4b; }
+.asin { font-size: 10px; color: #778391; }
+.retailers { margin-top: 15px; }
+.section-heading { font-size: 13px; font-weight: 700; }
+.hint { font-size: 11px; line-height: 1.5; margin: 6px 0 11px; }
+.compare-button { width: 100%; border: 0; border-radius: 9px; background: #147a4b; color: white; padding: 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.compare-button:disabled { opacity: .65; cursor: wait; }
+.results { margin-top: 10px; }
+.retailer-result { background: white; border: 1px solid #e3e7eb; border-radius: 10px; padding: 10px; margin: 8px 0; }
+.result-heading { font-size: 12px; font-weight: 750; margin-bottom: 6px; }
+.result-note { font-size: 10px; line-height: 1.45; margin: 0; }
+.candidate { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-top: 1px solid #eef0f2; color: inherit; text-decoration: none; }
+.candidate-title { font-size: 10px; line-height: 1.4; flex: 1; }
+.candidate-price { white-space: nowrap; font-size: 11px; color: #147a4b; }
+.comparison-note { background: #eef7f1; border-radius: 8px; padding: 9px; font-size: 10px; line-height: 1.45; }
+.manual-search { margin-top: 12px; font-size: 11px; color: #465260; }
+.manual-search summary { cursor: pointer; padding: 5px 0; }
+.store-button { width: 100%; border: 1px solid #e1e5e9; border-radius: 9px; background: white; padding: 10px 12px; margin: 5px 0; display: flex; justify-content: space-between; align-items: center; color: #263442; font-size: 11px; cursor: pointer; }
+.store-name { font-weight: 700; }
+footer { font-size: 10px; line-height: 1.5; margin-top: 13px; }
+.hidden { display: none; }
+
+body { width: 430px; }
+.app { max-height: 600px; overflow-y: auto; }
+.ai-lab { margin-top: 16px; padding: 13px; background: #fff; border: 1px solid #e3e7eb; border-radius: 12px; }
+.field-label { display: block; margin: 9px 0 4px; font-size: 10px; font-weight: 700; color: #52606d; }
+.ai-lab input, .ai-lab select, .ai-lab textarea { width: 100%; border: 1px solid #dce1e6; border-radius: 7px; padding: 8px; color: #17202a; background: #fff; font: inherit; font-size: 11px; }
+.ai-lab textarea { resize: vertical; line-height: 1.4; }
+.secondary-button { border: 1px solid #dce1e6; background: #f7f8fa; color: #263442; border-radius: 7px; padding: 7px 9px; font-size: 10px; font-weight: 700; cursor: pointer; }
+#save-keys { width: 100%; margin-top: 8px; }
+#ai-run { margin-top: 10px; }
+.ai-stream { white-space: pre-wrap; overflow-wrap: anywhere; min-height: 80px; max-height: 190px; overflow: auto; padding: 9px; border-radius: 8px; background: #17202a; color: #e8edf2; font: 10px/1.5 ui-monospace, monospace; }
+.baseline-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 14px; }
+.table-wrap { overflow-x: auto; }
+.metrics-table { width: 100%; border-collapse: collapse; font-size: 9px; text-align: left; }
+.metrics-table th, .metrics-table td { border-bottom: 1px solid #e9edf0; padding: 7px 4px; vertical-align: top; }
+.metrics-table th { color: #687482; font-weight: 700; }
+.metrics-table td { overflow-wrap: anywhere; }
